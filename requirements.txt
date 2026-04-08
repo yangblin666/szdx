@@ -1,0 +1,13 @@
+# Streamlit 核心框架
+streamlit>=1.30.0
+# 文档读取（关键！包名必须写 python-docx，导入用 docx）
+python-docx>=1.0.0
+# Kimi API 调用
+openai>=1.0.0
+# LangChain 生态（如果代码中用到了）
+langchain>=1.0.0
+langchain-openai>=1.0.0
+# 数据处理
+pandas>=2.0.0
+# 环境变量管理
+python-dotenv>=1.0.0
